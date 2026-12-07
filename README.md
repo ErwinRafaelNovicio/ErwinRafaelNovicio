@@ -1,7 +1,7 @@
 # Hi, I'm Erwin Rafael Novicio 👋
 
 **M.Sc. student in Mechanical Engineering (Mechatronics and Robotics) at Politecnico di Milano.**
-I'm interested in robots that can understand their environment and act autonomously, combining control theory, mathematical modelling and machine learning. Right now, I'm especially interested in exploring robot learning foundation models for robotics (VLMs and VLAs).
+I'm interested in robots that can understand their environment and act autonomously, combining control theory, mathematical modelling and machine learning. Right now, I'm especially interested in exploring robot learning and foundation models for robotics (VLMs and VLAs).
 
 **Connect with me:**
 
