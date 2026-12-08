@@ -26,7 +26,7 @@ My robotics, control and machine-learning projects are pinned below, or browse [
 
 ## 🛠️ Tech stack
 
-**Programming:** C/C++ · Python (NumPy, PyTorch, FEniCS, CasADi) · MATLAB/Simulink\
+**Programming:** C/C++ · Python (NumPy, PyTorch, FEniCS, Scikit-learn, CasADi) · MATLAB/Simulink\
 **Robotics:** ROS 2 · Gazebo · MuJoCo · Arduino\
 **Simulation and analysis:** Simscape · Abaqus · Ansys Mechanical and Fluent · COMSOL Multiphysics\
 **Design and CAD:** SolidWorks · Inventor · Solid Edge · Fusion 360 · AutoCAD · GD&T
